@@ -1,0 +1,9 @@
+# Bỏ qua dữ liệu ảnh
+orchids_dataset/
+archive/
+*.zip
+
+# Bỏ qua các file rác của môi trường Python
+.ipynb_checkpoints/
+__pycache__/
+*.pyc
